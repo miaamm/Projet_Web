@@ -1,0 +1,213 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Équipe enseignante du département Informatique — EFREI Paris.">
+  <title>Équipe — Dept. Informatique | EFREI Paris</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/equipe.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="header-brand">
+        <img src="media/images/Logo_Efrei_2022.svg.png" alt="Logo EFREI" class="efrei-logo">
+        <span class="site-title">Dept. Informatique - EFREI</span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Ouvrir le menu de navigation">
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+      </button>
+      <nav class="main-nav" id="main-nav" aria-label="Navigation principale">
+        <ul class="nav-list">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="formations.html">Formations</a></li>
+          <li><a href="equipe.html" aria-current="page">Équipe</a></li>
+          <li><a href="actualites.html">Actualités</a></li>
+          <li><a href="galerie.html">Galerie</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Hero -->
+    <section class="eq-hero">
+      <div class="container eq-hero__inner">
+        <div class="eq-hero__badge">Département Informatique</div>
+        <h1>Notre équipe enseignante</h1>
+        <p>Découvrez les experts qui forment les ingénieurs du numérique de demain</p>
+        <div class="eq-hero__stats">
+          <div class="eq-hero__stat"><span class="eq-hero__stat-num">6</span><span class="eq-hero__stat-label">Enseignants</span></div>
+          <div class="eq-hero__stat"><span class="eq-hero__stat-num">3</span><span class="eq-hero__stat-label">Spécialisations</span></div>
+          <div class="eq-hero__stat"><span class="eq-hero__stat-num">140<span class="stat-sup">+</span></span><span class="eq-hero__stat-label">Années cumulées</span></div>
+        </div>
+      </div>
+      <div class="eq-hero__wave" aria-hidden="true">
+        <svg viewBox="0 0 1440 80" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0,40 C360,80 1080,0 1440,40 L1440,80 L0,80 Z" fill="#ffffff"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- Recherche + filtres + grille -->
+    <section class="eq-section" aria-label="Équipe enseignante">
+      <div class="container">
+
+        <div class="eq-toolbar">
+          <div class="eq-search-wrap">
+            <svg class="eq-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+            </svg>
+            <input class="eq-search" id="eq-search" type="search" placeholder="Rechercher un enseignant…" aria-label="Rechercher un enseignant">
+          </div>
+          <div class="eq-filters" role="group" aria-label="Filtrer par spécialisation">
+            <button class="eq-filter-btn is-active" data-filter="tous">Tous</button>
+            <button class="eq-filter-btn" data-filter="Cybersécurité">Cybersécurité</button>
+            <button class="eq-filter-btn" data-filter="IA & Data">IA &amp; Data</button>
+            <button class="eq-filter-btn" data-filter="Dev logiciel">Dev logiciel</button>
+          </div>
+        </div>
+
+        <ul class="eq-grid" id="eq-grid" aria-live="polite">
+          <!-- Populated by JS -->
+        </ul>
+
+        <p class="eq-empty" id="eq-empty" hidden>Aucun enseignant ne correspond à cette recherche.</p>
+
+      </div>
+    </section>
+
+    <!-- Permanences -->
+    <section class="perm-section" aria-label="Permanences">
+      <div class="container">
+        <div class="perm-header">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="22" height="22" aria-hidden="true">
+            <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/>
+          </svg>
+          <h2>Permanences</h2>
+        </div>
+        <p class="perm-subtitle">Créneaux de disponibilité des enseignants — campus Villejuif</p>
+
+        <div class="perm-table-wrap">
+          <table class="perm-table" id="perm-table">
+            <thead id="perm-thead"><!-- Populated by JS --></thead>
+            <tbody id="perm-tbody"><!-- Populated by JS --></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="eq-cta-section">
+      <div class="container eq-cta__inner">
+        <h2>Une question pour un enseignant ?</h2>
+        <p>Consultez les créneaux de permanence ou envoyez un message directement au département.</p>
+        <div class="eq-cta__actions">
+          <a href="index.html#contact" class="btn btn--white">Contacter le département</a>
+          <a href="formations.html" class="btn btn--outline-white">Voir les formations</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer riche -->
+  <footer class="rich-footer">
+    <div class="container rich-footer__grid">
+
+      <!-- Colonne 1 : brand -->
+      <div class="rf-col rf-col--brand">
+        <a href="index.html" class="rf-brand">
+          <img src="media/images/Logo_Efrei_2022.svg.png" alt="Logo EFREI" class="efrei-logo-footer">
+          <span class="rf-site-name">Dept. Informatique<br>EFREI Paris</span>
+        </a>
+        <p class="rf-desc">Le département informatique de l'EFREI forme les ingénieurs du numérique de demain à travers des programmes d'excellence en cybersécurité, intelligence artificielle et développement logiciel.</p>
+        <div class="rf-social" aria-label="Réseaux sociaux">
+          <a href="#" class="rf-social-link" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="#" class="rf-social-link" aria-label="Twitter / X">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+          <a href="#" class="rf-social-link" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+          <a href="#" class="rf-social-link" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="18" height="18"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="#" class="rf-social-link" aria-label="YouTube">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="white"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Colonne 2 : navigation -->
+      <div class="rf-col">
+        <h3 class="rf-col-title">Navigation</h3>
+        <ul class="rf-links">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="formations.html">Formations</a></li>
+          <li><a href="equipe.html">Équipe enseignante</a></li>
+          <li><a href="actualites.html">Actualités</a></li>
+          <li><a href="apropos.html">À propos &amp; Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Colonne 3 : spécialisations -->
+      <div class="rf-col">
+        <h3 class="rf-col-title">Spécialisations</h3>
+        <ul class="rf-links">
+          <li><a href="formations.html">Cybersécurité</a></li>
+          <li><a href="formations.html">Intelligence Artificielle &amp; Data</a></li>
+          <li><a href="formations.html">Développement logiciel</a></li>
+          <li><a href="formations.html">Programmes BAC+3</a></li>
+          <li><a href="formations.html">Programmes BAC+4 / BAC+5</a></li>
+        </ul>
+      </div>
+
+      <!-- Colonne 4 : légal + contact -->
+      <div class="rf-col">
+        <h3 class="rf-col-title">Informations</h3>
+        <ul class="rf-links">
+          <li><a href="apropos.html">Mentions légales</a></li>
+          <li><a href="apropos.html">Politique de confidentialité</a></li>
+          <li><a href="apropos.html">À propos du département</a></li>
+          <li><a href="index.html#contact">Nous contacter</a></li>
+        </ul>
+        <div class="rf-contact">
+          <p>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="14" height="14" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            30 avenue de la République, 94800 Villejuif
+          </p>
+          <p>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="14" height="14" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            info-informatique@efrei.fr
+          </p>
+          <p>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="14" height="14" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2.18h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.13 6.13l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7a2 2 0 0 1 1.72 2.02z"/></svg>
+            +33 1 46 77 46 77
+          </p>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="rf-bottom">
+      <div class="container rf-bottom__inner">
+        <p>&copy; 2026 EFREI — Département Informatique. Tous droits réservés.</p>
+        <a href="apropos.html">Mentions légales</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/equipe.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,113 @@
+{
+  "enseignants": [
+    {
+      "id": "martin",
+      "nom": "Claire Martin",
+      "civilite": "Mme",
+      "titre": "Professeure associée",
+      "specialite": "Cybersécurité",
+      "email": "c.martin@efrei.fr",
+      "photo": "media/images/equipe/martin.jpg",
+      "initiales": "CM",
+      "bio": "Experte en sécurité des systèmes d'information et cryptographie. Ancienne ingénieure chez Thales Group.",
+      "domaines": ["Cryptographie", "Pentest", "Audit SI"]
+    },
+    {
+      "id": "dupont",
+      "nom": "Philippe Dupont",
+      "civilite": "M.",
+      "titre": "Maître de conférences",
+      "specialite": "IA & Data",
+      "email": "p.dupont@efrei.fr",
+      "photo": "media/images/equipe/dupont.jpg",
+      "initiales": "PD",
+      "bio": "Chercheur en intelligence artificielle et traitement du langage naturel. Doctorat en informatique de Paris-Saclay.",
+      "domaines": ["Machine Learning", "NLP", "Data Engineering"]
+    },
+    {
+      "id": "belkacem",
+      "nom": "Nadia Belkacem",
+      "civilite": "Mme",
+      "titre": "Professeure associée",
+      "specialite": "Dev logiciel",
+      "email": "n.belkacem@efrei.fr",
+      "photo": "media/images/equipe/belkacem.jpg",
+      "initiales": "NB",
+      "bio": "Architecte logicielle senior, 12 ans d'expérience en développement fullstack et DevOps.",
+      "domaines": ["Architecture", "Web", "DevOps"]
+    },
+    {
+      "id": "mercier",
+      "nom": "Laurent Mercier",
+      "civilite": "M.",
+      "titre": "Chargé de cours",
+      "specialite": "Cybersécurité",
+      "email": "l.mercier@efrei.fr",
+      "photo": "media/images/equipe/mercier.jpg",
+      "initiales": "LM",
+      "bio": "Consultant en cybersécurité et réseaux. Certifié CISSP et CEH. Intervient également pour l'ANSSI.",
+      "domaines": ["Réseaux", "Forensique", "SOC"]
+    },
+    {
+      "id": "garnier",
+      "nom": "Hélène Garnier",
+      "civilite": "Mme",
+      "titre": "Maîtresse de conférences",
+      "specialite": "IA & Data",
+      "email": "h.garnier@efrei.fr",
+      "photo": "media/images/equipe/garnier.jpg",
+      "initiales": "HG",
+      "bio": "Spécialiste en visualisation de données et business intelligence. Ex-data scientist chez Société Générale.",
+      "domaines": ["Visualisation", "BI", "Data Science"]
+    },
+    {
+      "id": "leclerc",
+      "nom": "Romain Leclerc",
+      "civilite": "M.",
+      "titre": "Chargé de cours",
+      "specialite": "Dev logiciel",
+      "email": "r.leclerc@efrei.fr",
+      "photo": "media/images/equipe/leclerc.jpg",
+      "initiales": "RL",
+      "bio": "Développeur fullstack et formateur. Passionné d'open source, contributeur actif sur plusieurs projets.",
+      "domaines": ["Mobile", "Web", "Qualité logicielle"]
+    }
+  ],
+  "permanences": {
+    "jours": ["Lundi", "Mardi", "Mercredi", "Jeudi", "Vendredi"],
+    "creneaux": [
+      {
+        "heure": "09h – 10h",
+        "lundi":    "Mme Martin — B204",
+        "mardi":    null,
+        "mercredi": "Mme Belkacem — A112",
+        "jeudi":    "M. Dupont — Lab IA",
+        "vendredi": null
+      },
+      {
+        "heure": "10h – 11h",
+        "lundi":    null,
+        "mardi":    "M. Mercier — C301",
+        "mercredi": null,
+        "jeudi":    "Mme Garnier — B108",
+        "vendredi": "M. Leclerc — Lab Dev"
+      },
+      {
+        "heure": "14h – 15h",
+        "lundi":    "M. Dupont — Lab IA",
+        "mardi":    "Mme Martin — B204",
+        "mercredi": "M. Mercier — C301",
+        "jeudi":    null,
+        "vendredi": "Mme Garnier — A205"
+      },
+      {
+        "heure": "16h – 17h",
+        "lundi":    "Mme Belkacem — A112",
+        "mardi":    null,
+        "mercredi": "M. Leclerc — Lab Dev",
+        "jeudi":    "Mme Martin — B204",
+        "vendredi": null
+      }
+    ]
+  }
+}

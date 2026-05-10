@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "titre": "Hackathon IA : nos étudiants remportent le premier prix national",
+    "resume": "L'équipe EFREILab a décroché la première place au concours national Data Challenge avec un projet de détection précoce de pannes industrielles par apprentissage automatique.",
+    "date": "2025-05-28",
+    "dateLabel": "28 mai 2025",
+    "categorie": "Événement",
+    "image": "media/images/pexels-andy-barbour-6684506.jpg",
+    "lien": "actualites.html"
+  },
+  {
+    "id": 2,
+    "titre": "Conférence cybersécurité : retour sur les enjeux de 2025",
+    "resume": "Experts du CERT national, chercheurs et praticiens se sont réunis pour analyser les grandes tendances cyber : ransomwares, IA offensive et sécurité des architectures cloud.",
+    "date": "2025-05-15",
+    "dateLabel": "15 mai 2025",
+    "categorie": "Conférence",
+    "image": "media/images/pexels-tima-miroshnichenko-5380655.jpg",
+    "lien": "actualites.html"
+  },
+  {
+    "id": 3,
+    "titre": "EFREI Paris dévoile son plan stratégique 2025-2030",
+    "resume": "L'école présente sa nouvelle feuille de route : renforcement des partenariats industriels, ouverture de nouveaux campus et développement de filières d'excellence en IA et cybersécurité.",
+    "date": "2025-04-10",
+    "dateLabel": "10 avril 2025",
+    "categorie": "Événement",
+    "image": "media/images/Efrei-plan-strategique.png",
+    "lien": "actualites.html"
+  },
+  {
+    "id": 4,
+    "titre": "Projet de recherche : Navigation autonome par vision embarquée",
+    "resume": "Une équipe de cinq étudiants de M2 a développé un système de navigation autonome utilisant la vision par ordinateur pour des drones d'inspection industrielle, en partenariat avec le laboratoire LISSI.",
+    "date": "2024-12-05",
+    "dateLabel": "5 décembre 2024",
+    "categorie": "Projet",
+    "image": "media/images/actu-4.jpg",
+    "lien": "actualites.html"
+  },
+  {
+    "id": 5,
+    "titre": "Cérémonie de remise des diplômes : promotion 2025 à l'honneur",
+    "resume": "La promotion 2025 a officiellement reçu ses diplômes lors d'une cérémonie émouvante réunissant étudiants, familles et enseignants au sein du campus EFREI. Un moment de fierté collective.",
+    "date": "2025-06-12",
+    "dateLabel": "12 juin 2025",
+    "categorie": "Événement",
+    "image": "media/images/actu-5.jpg",
+    "lien": "actualites.html"
+  },
+  {
+    "id": 6,
+    "titre": "Hackathon IA : nos étudiants remportent le premier prix national",
+    "resume": "L'équipe EFREILab a décroché la première place au concours national Data Challenge organisé par le Ministère du Numérique, avec un projet de détection précoce de pannes industrielles par apprentissage automatique.",
+    "date": "2025-05-28",
+    "dateLabel": "28 mai 2025",
+    "categorie": "Événement",
+    "image": "media/images/actu-6.jpg",
+    "lien": "actualites.html"
+  },
+  {
+    "id": 7,
+    "titre": "Conférence cybersécurité : retour sur les enjeux de 2025",
+    "resume": "Experts du CERT national, chercheurs et praticiens se sont réunis pour analyser les grandes tendances de la menace cyber : ransomwares, IA offensive et sécurité des architectures cloud.",
+    "date": "2025-05-15",
+    "dateLabel": "15 mai 2025",
+    "categorie": "Conférence",
+    "image": "media/images/actu-7.jpg",
+    "lien": "actualites.html"
+  },
+  {
+    "id": 8,
+    "titre": "Partenariat pédagogique avec Microsoft France",
+    "resume": "Un accord cadre avec Microsoft France permettra aux étudiants d'accéder à des certifications Azure, à des ressources cloud et à des ateliers animés par des ingénieurs Microsoft tout au long de l'année.",
+    "date": "2025-04-08",
+    "dateLabel": "8 avril 2025",
+    "categorie": "Partenariat",
+    "image": "media/images/actu-8.jpg",
+    "lien": "actualites.html"
+  }
+]

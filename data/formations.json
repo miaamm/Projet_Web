@@ -1,0 +1,178 @@
+{
+  "matieres": [
+    { "niveau": "BAC+3", "nom": "Algorithmique & Structures de données", "desc": "Conception d'algorithmes, complexité, listes, arbres et graphes", "ects": 6 },
+    { "niveau": "BAC+3", "nom": "Programmation orientée objet", "desc": "Java, Python, design patterns fondamentaux", "ects": 5 },
+    { "niveau": "BAC+3", "nom": "Réseaux & Protocoles", "desc": "TCP/IP, routage, switching, administration réseau", "ects": 5 },
+    { "niveau": "BAC+3", "nom": "Bases de données", "desc": "Modélisation relationnelle, SQL, introduction au NoSQL", "ects": 4 },
+    { "niveau": "BAC+3", "nom": "Mathématiques pour l'ingénieur", "desc": "Algèbre linéaire, probabilités, statistiques", "ects": 6 },
+    { "niveau": "BAC+3", "nom": "Systèmes d'exploitation", "desc": "Linux, gestion des processus, mémoire et systèmes de fichiers", "ects": 4 },
+    { "niveau": "BAC+4", "nom": "Architecture logicielle", "desc": "Design patterns avancés, microservices, API REST", "ects": 5 },
+    { "niveau": "BAC+4", "nom": "Développement Full Stack", "desc": "Front-end (React/Vue) et back-end (Node.js, Spring Boot)", "ects": 6 },
+    { "niveau": "BAC+4", "nom": "Administration réseaux & Cloud", "desc": "AWS, Azure, virtualisation, conteneurs Docker/Kubernetes", "ects": 5 },
+    { "niveau": "BAC+4", "nom": "Introduction au Machine Learning", "desc": "Régression, classification, évaluation de modèles avec Scikit-learn", "ects": 5 },
+    { "niveau": "BAC+4", "nom": "Sécurité des systèmes d'information", "desc": "Cryptographie, PKI, protocoles sécurisés, tests d'intrusion", "ects": 5 },
+    { "niveau": "BAC+4", "nom": "Projet intégrateur", "desc": "Développement agile d'une application complète en équipe", "ects": 6 },
+    { "niveau": "BAC+5", "nom": "Cybersécurité & Cryptographie avancée", "desc": "Pentest, forensique, cyberdéfense, conformité RGPD", "ects": 6 },
+    { "niveau": "BAC+5", "nom": "Big Data & Machine Learning", "desc": "Hadoop, Spark, deep learning, déploiement de modèles en production", "ects": 6 },
+    { "niveau": "BAC+5", "nom": "Intelligence Artificielle appliquée", "desc": "NLP, computer vision, IA générative et LLM", "ects": 5 },
+    { "niveau": "BAC+5", "nom": "Cloud & DevOps", "desc": "CI/CD, Infrastructure as Code, Terraform, monitoring", "ects": 5 },
+    { "niveau": "BAC+5", "nom": "Systèmes embarqués & IoT", "desc": "Programmation bas niveau, temps réel, objets connectés", "ects": 5 },
+    { "niveau": "BAC+5", "nom": "Mémoire de fin d'études", "desc": "Projet de recherche ou mission en entreprise (6 mois)", "ects": 30 }
+  ],
+  "specialisations": [
+    {
+      "id": "cyber",
+      "nom": "Cybersécurité & Réseaux",
+      "couleur": "blue",
+      "desc": "Formez-vous aux métiers de la sécurité informatique : audit, pentest, cryptographie et protection des infrastructures critiques. Trois options : Cybersécurité & IA, Réseaux & Cloud, Cyberdéfense.",
+      "tags": ["Pentest", "Cryptographie", "Cloud sécurisé", "Cyberdéfense", "RGPD"],
+      "niveaux": ["BAC+3", "BAC+5"]
+    },
+    {
+      "id": "ia",
+      "nom": "Data Science & IA",
+      "couleur": "cyan",
+      "desc": "Maîtrisez l'intelligence artificielle, le Big Data et le Machine Learning. Du traitement de données massives aux modèles d'IA générative, préparez-vous aux métiers les plus recherchés du numérique.",
+      "tags": ["Machine Learning", "Big Data", "Deep Learning", "NLP", "IA générative"],
+      "niveaux": ["BAC+3", "BAC+5"]
+    },
+    {
+      "id": "dev",
+      "nom": "Logiciels & Systèmes d'Information",
+      "couleur": "indigo",
+      "desc": "Concevez et développez des applications robustes : architecture logicielle, développement Full Stack, DevOps et transformation numérique des entreprises.",
+      "tags": ["Full Stack", "Architecture", "DevOps", "Agile", "Cloud"],
+      "niveaux": ["BAC+3", "BAC+5"]
+    },
+    {
+      "id": "embarque",
+      "nom": "Systèmes Embarqués & IoT",
+      "couleur": "teal",
+      "desc": "Programmez des systèmes embarqués, des objets connectés et des applications temps réel. Une filière unique pour maîtriser l'informatique au plus proche du matériel.",
+      "tags": ["Embarqué", "IoT", "Temps réel", "C/C++", "FPGA"],
+      "niveaux": ["BAC+4", "BAC+5"]
+    }
+  ],
+  "parcours": [
+    {
+      "titre": "Bachelor Informatique",
+      "niveau": "BAC+3",
+      "duree": "3 ans",
+      "desc": "Licence en Sciences et Ingénierie — Informatique. Socle technique solide pour intégrer le cycle ingénieur ou le marché du travail.",
+      "couleur": "blue"
+    },
+    {
+      "titre": "Bachelor Cybersécurité & Réseaux",
+      "niveau": "BAC+3",
+      "duree": "3 ans",
+      "desc": "Licence spécialisée en sécurité des systèmes, réseaux et protection des données. Disponible en alternance.",
+      "couleur": "cyan"
+    },
+    {
+      "titre": "Cycle Ingénieur",
+      "niveau": "BAC+5",
+      "duree": "3 à 5 ans",
+      "desc": "Diplôme d'ingénieur accrédité CTI. 4 filières et 13 majeures de spécialisation. Semestre international obligatoire.",
+      "couleur": "indigo"
+    },
+    {
+      "titre": "Mastère Spécialisé Cybersécurité",
+      "niveau": "BAC+6",
+      "duree": "1 an",
+      "desc": "Formation d'excellence post-ingénieur avec 3 options : Cybersécurité & IA, Réseaux & Cloud, Cyberdéfense.",
+      "couleur": "blue"
+    },
+    {
+      "titre": "Mastère Data & Generative AI",
+      "niveau": "BAC+6",
+      "duree": "1 an",
+      "desc": "Expertise en IA générative, LLM et ingénierie des données pour les métiers de la Data Science avancée.",
+      "couleur": "cyan"
+    },
+    {
+      "titre": "Mastère Dev Manager Full Stack",
+      "niveau": "BAC+6",
+      "duree": "1 an",
+      "desc": "Management technique et développement full stack pour piloter des équipes et des projets numériques complexes.",
+      "couleur": "indigo"
+    }
+  ],
+  "emploiDuTemps": {
+    "semaines": [
+      {
+        "label": "Semaine du 12 au 16 mai 2026",
+        "jours": [
+          {
+            "nom": "Lundi",
+            "cours": [
+              { "heure": "08h00 – 10h00", "matiere": "Algorithmique", "salle": "A201", "type": "CM", "niveau": "BAC+3" },
+              { "heure": "14h00 – 16h00", "matiere": "Machine Learning", "salle": "B105", "type": "TD", "niveau": "BAC+5" }
+            ]
+          },
+          {
+            "nom": "Mardi",
+            "cours": [
+              { "heure": "10h00 – 12h00", "matiere": "Bases de données", "salle": "C301", "type": "CM", "niveau": "BAC+4" },
+              { "heure": "14h00 – 18h00", "matiere": "Projet intégrateur", "salle": "Fablab", "type": "Projet", "niveau": "BAC+4" }
+            ]
+          },
+          {
+            "nom": "Mercredi",
+            "cours": [
+              { "heure": "08h00 – 10h00", "matiere": "Réseaux & Protocoles", "salle": "A102", "type": "TP", "niveau": "BAC+3" },
+              { "heure": "10h00 – 12h00", "matiere": "Cybersécurité avancée", "salle": "C201", "type": "CM", "niveau": "BAC+5" }
+            ]
+          },
+          {
+            "nom": "Jeudi",
+            "cours": [
+              { "heure": "08h00 – 12h00", "matiere": "Cloud & DevOps", "salle": "Labo Infra", "type": "TP", "niveau": "BAC+5" },
+              { "heure": "14h00 – 16h00", "matiere": "Architecture logicielle", "salle": "B203", "type": "TD", "niveau": "BAC+4" }
+            ]
+          },
+          {
+            "nom": "Vendredi",
+            "cours": [
+              { "heure": "10h00 – 12h00", "matiere": "Développement Full Stack", "salle": "Info 3", "type": "TP", "niveau": "BAC+4" }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Semaine du 19 au 23 mai 2026",
+        "jours": [
+          {
+            "nom": "Lundi",
+            "cours": [
+              { "heure": "08h00 – 10h00", "matiere": "Mathématiques ingénieur", "salle": "A101", "type": "CM", "niveau": "BAC+3" }
+            ]
+          },
+          {
+            "nom": "Mardi",
+            "cours": [
+              { "heure": "10h00 – 12h00", "matiere": "Big Data & ML", "salle": "B105", "type": "CM", "niveau": "BAC+5" },
+              { "heure": "14h00 – 16h00", "matiere": "Développement Full Stack", "salle": "Info 3", "type": "TD", "niveau": "BAC+4" }
+            ]
+          },
+          {
+            "nom": "Mercredi",
+            "cours": []
+          },
+          {
+            "nom": "Jeudi",
+            "cours": [
+              { "heure": "09h00 – 13h00", "matiere": "Projet intégrateur", "salle": "Fablab", "type": "Projet", "niveau": "BAC+4" }
+            ]
+          },
+          {
+            "nom": "Vendredi",
+            "cours": [
+              { "heure": "08h00 – 10h00", "matiere": "Cybersécurité avancée", "salle": "C201", "type": "TP", "niveau": "BAC+5" },
+              { "heure": "14h00 – 16h00", "matiere": "Algorithmique", "salle": "A201", "type": "TD", "niveau": "BAC+3" }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

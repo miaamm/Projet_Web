@@ -1,0 +1,586 @@
+/* ============================================================
+   Couleurs par catégorie
+   ============================================================ */
+:root {
+  --cat-hack:     #003189;
+  --cat-diplome:  #0077b6;
+  --cat-conf:     #0096c7;
+  --cat-event:    #4361ee;
+}
+
+/* ============================================================
+   Shared helpers
+   ============================================================ */
+.btn {
+  display: inline-block;
+  padding: 0.7rem 1.75rem;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 0.9375rem;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+  white-space: nowrap;
+  border: 2px solid transparent;
+  cursor: pointer;
+}
+
+.btn--white {
+  background-color: white;
+  color: var(--color-primary);
+  border-color: white;
+}
+
+.btn--white:hover { background-color: var(--color-accent); }
+
+.btn--outline-white {
+  background-color: transparent;
+  color: white;
+  border-color: rgba(255, 255, 255, 0.65);
+}
+
+.btn--outline-white:hover {
+  background-color: rgba(255, 255, 255, 0.12);
+  border-color: white;
+}
+
+/* ============================================================
+   Hero
+   ============================================================ */
+.gal-hero {
+  background: linear-gradient(135deg, #001566 0%, #003189 55%, #0077b6 100%);
+  color: white;
+  padding-top: 5rem;
+  padding-bottom: 5rem;
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+}
+
+.gal-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 80% 30%, rgba(0, 150, 199, 0.18) 0%, transparent 55%);
+  pointer-events: none;
+}
+
+.gal-hero__inner {
+  position: relative;
+  z-index: 1;
+}
+
+.gal-hero__badge {
+  display: inline-block;
+  background-color: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: white;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 0.3rem 1.1rem;
+  border-radius: 999px;
+  margin-bottom: 1.5rem;
+}
+
+.gal-hero h1 {
+  font-size: 2.8rem;
+  color: white;
+  margin-bottom: 1rem;
+}
+
+.gal-hero__inner > p {
+  font-size: 1.05rem;
+  opacity: 0.88;
+  max-width: 600px;
+  margin-inline: auto;
+  line-height: 1.7;
+}
+
+.gal-hero__wave {
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  right: 0;
+  line-height: 0;
+}
+
+.gal-hero__wave svg {
+  width: 100%;
+  height: 70px;
+}
+
+/* ============================================================
+   Section galerie
+   ============================================================ */
+.gal-section {
+  padding-block: 4rem;
+  background-color: white;
+}
+
+/* Filtres */
+.gal-filters {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin-bottom: 2.5rem;
+}
+
+.gal-filter-btn {
+  padding: 0.5rem 1.3rem;
+  border-radius: 999px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  border: 2px solid var(--color-border);
+  color: #666;
+  background-color: white;
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.gal-filter-btn:hover {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+.gal-filter-btn.is-active {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+  color: white;
+}
+
+.gal-filter-btn[data-filter="Hackathons"].is-active        { background-color: var(--cat-hack);    border-color: var(--cat-hack); }
+.gal-filter-btn[data-filter="Remises de diplômes"].is-active { background-color: var(--cat-diplome); border-color: var(--cat-diplome); }
+.gal-filter-btn[data-filter="Conférences"].is-active       { background-color: var(--cat-conf);    border-color: var(--cat-conf); }
+.gal-filter-btn[data-filter="Événements"].is-active        { background-color: var(--cat-event);   border-color: var(--cat-event); }
+
+/* Grille */
+.gal-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+}
+
+/* Carte photo */
+.gal-card {
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+  cursor: pointer;
+  aspect-ratio: 4 / 3;
+  background-color: #1a3a6e;
+  box-shadow: 0 2px 14px rgba(0, 49, 137, 0.1);
+}
+
+.gal-card__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.45s ease;
+}
+
+.gal-card__placeholder {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  inset: 0;
+}
+
+/* Overlay gradient + texte */
+.gal-card__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0, 15, 60, 0.82) 0%, rgba(0, 15, 60, 0.1) 55%, transparent 100%);
+  transition: background 0.35s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 1.1rem 1.25rem;
+}
+
+.gal-card:hover .gal-card__img {
+  transform: scale(1.06);
+}
+
+.gal-card:hover .gal-card__overlay {
+  background: linear-gradient(to top, rgba(0, 21, 102, 0.9) 0%, rgba(0, 21, 102, 0.3) 60%, transparent 100%);
+}
+
+.gal-card__cat {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.7);
+  margin-bottom: 0.25rem;
+  opacity: 0;
+  transform: translateY(6px);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.gal-card:hover .gal-card__cat {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.gal-card__title {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: white;
+  line-height: 1.35;
+}
+
+/* Icône loupe au hover */
+.gal-card__zoom {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(0.7);
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  opacity: 0;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.gal-card:hover .gal-card__zoom {
+  opacity: 1;
+  transform: translate(-50%, -50%) scale(1);
+}
+
+/* Charger plus */
+.gal-load-wrap {
+  text-align: center;
+  margin-top: 2.5rem;
+}
+
+.gal-load-btn {
+  padding: 0.7rem 2.5rem;
+  border-radius: 999px;
+  background-color: var(--color-primary);
+  color: white;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.gal-load-btn:hover {
+  background-color: #002070;
+  transform: translateY(-2px);
+}
+
+.gal-empty {
+  text-align: center;
+  color: #aaa;
+  padding: 4rem 0;
+  font-size: 1rem;
+  grid-column: 1 / -1;
+}
+
+/* ============================================================
+   Lightbox (inspiré W3Schools howto_js_lightbox)
+   ============================================================ */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 10, 40, 0.92);
+  backdrop-filter: blur(6px);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+  animation: lbIn 0.22s ease;
+}
+
+@keyframes lbIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+.lightbox[hidden] { display: none; }
+
+.lightbox__close {
+  position: fixed;
+  top: 1.25rem;
+  right: 1.5rem;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.12);
+  color: white;
+  font-size: 1.5rem;
+  line-height: 1;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s ease;
+  z-index: 10;
+}
+
+.lightbox__close:hover { background-color: rgba(255, 255, 255, 0.25); }
+
+.lightbox__nav {
+  position: fixed;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.12);
+  color: white;
+  font-size: 1.2rem;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s ease;
+  z-index: 10;
+}
+
+.lightbox__nav:hover { background-color: rgba(255, 255, 255, 0.25); }
+.lightbox__nav--prev { left: 1.25rem; }
+.lightbox__nav--next { right: 1.25rem; }
+
+.lightbox__nav:disabled {
+  opacity: 0.3;
+  cursor: default;
+}
+
+.lightbox__content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.25rem;
+  max-width: 860px;
+  width: 100%;
+  animation: lbContentIn 0.25s ease;
+}
+
+@keyframes lbContentIn {
+  from { transform: scale(0.95); opacity: 0; }
+  to   { transform: scale(1);    opacity: 1; }
+}
+
+.lightbox__img-wrap {
+  width: 100%;
+  border-radius: 12px;
+  overflow: hidden;
+  background-color: #1a3a6e;
+  max-height: 70vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.lightbox__img {
+  width: 100%;
+  max-height: 70vh;
+  object-fit: contain;
+  display: block;
+}
+
+.lightbox__img-placeholder {
+  width: 100%;
+  height: 400px;
+  background: linear-gradient(135deg, #1a3a6e 0%, #0077b6 100%);
+}
+
+.lightbox__img-placeholder[hidden] { display: none; }
+
+.lightbox__info {
+  text-align: center;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.lightbox__cat {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.lightbox__title {
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.lightbox__date {
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.6);
+  margin: 0;
+}
+
+.lightbox__counter {
+  font-size: 0.8rem;
+  color: rgba(255, 255, 255, 0.4);
+  margin: 0;
+}
+
+/* ============================================================
+   CTA
+   ============================================================ */
+.gal-cta-section {
+  background: linear-gradient(135deg, #001566 0%, #003189 55%, #0077b6 100%);
+  padding-block: 5rem;
+  text-align: center;
+  color: white;
+}
+
+.gal-cta__inner h2 {
+  font-size: 2rem;
+  color: white;
+  margin-bottom: 0.75rem;
+}
+
+.gal-cta__inner p {
+  opacity: 0.88;
+  font-size: 1.05rem;
+  margin-bottom: 2.25rem;
+  line-height: 1.65;
+}
+
+.gal-cta__actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* ============================================================
+   Footer riche
+   ============================================================ */
+.rich-footer { background-color: #0a1628; color: rgba(255, 255, 255, 0.75); }
+
+.rich-footer__grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1.4fr;
+  gap: 3rem;
+  padding-block: 3.5rem;
+  align-items: start;
+}
+
+.rf-col--brand { display: flex; flex-direction: column; gap: 1.1rem; }
+
+.rf-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  text-decoration: none;
+  color: white;
+}
+
+.rf-logo {
+  width: 42px;
+  height: 42px;
+  border-radius: 8px;
+  background-color: var(--color-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.rf-logo span { color: white; font-weight: 800; font-size: 1rem; letter-spacing: -0.5px; }
+
+.rf-site-name { font-weight: 700; font-size: 0.875rem; color: white; line-height: 1.35; }
+
+.rf-desc { font-size: 0.85rem; line-height: 1.7; opacity: 0.7; margin: 0; }
+
+.rf-social { display: flex; gap: 0.6rem; }
+
+.rf-social-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  background-color: rgba(255, 255, 255, 0.07);
+  color: rgba(255, 255, 255, 0.7);
+  transition: background-color 0.2s ease, color 0.2s ease;
+  text-decoration: none;
+}
+
+.rf-social-link:hover { background-color: var(--color-primary); color: white; }
+
+.rf-col-title {
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: white;
+  margin-bottom: 1.1rem;
+}
+
+.rf-links { display: flex; flex-direction: column; gap: 0.6rem; list-style: none; }
+
+.rf-links a { font-size: 0.875rem; color: rgba(255,255,255,0.65); text-decoration: none; transition: color 0.15s ease; }
+.rf-links a:hover { color: white; }
+
+.rf-contact { margin-top: 1.5rem; display: flex; flex-direction: column; gap: 0.55rem; }
+
+.rf-contact p {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  font-size: 0.82rem;
+  color: rgba(255, 255, 255, 0.6);
+  margin: 0;
+  line-height: 1.45;
+}
+
+.rf-contact p svg { flex-shrink: 0; margin-top: 2px; }
+
+.rf-bottom { border-top: 1px solid rgba(255, 255, 255, 0.08); }
+
+.rf-bottom__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-block: 1.1rem;
+  font-size: 0.82rem;
+  color: rgba(255, 255, 255, 0.45);
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.rf-bottom__inner a { color: rgba(255,255,255,0.45); text-decoration: underline; text-underline-offset: 3px; transition: color 0.15s ease; }
+.rf-bottom__inner a:hover { color: white; }
+
+/* ============================================================
+   Responsive
+   ============================================================ */
+@media (max-width: 1024px) {
+  .rich-footer__grid { grid-template-columns: 1fr 1fr; }
+  .rf-col--brand { grid-column: 1 / -1; }
+}
+
+@media (max-width: 768px) {
+  .gal-hero h1 { font-size: 2rem; }
+  .gal-grid { grid-template-columns: repeat(2, 1fr); }
+  .lightbox__nav--prev { left: 0.5rem; }
+  .lightbox__nav--next { right: 0.5rem; }
+  .rich-footer__grid { grid-template-columns: 1fr; gap: 2rem; }
+}
+
+@media (max-width: 480px) {
+  .gal-grid { grid-template-columns: 1fr; }
+  .gal-cta__actions { flex-direction: column; align-items: center; }
+}

@@ -1,0 +1,86 @@
+[
+  {
+    "id": 1,
+    "titre": "Hackathon EFREI 2024",
+    "categorie": "Hackathons",
+    "image": "media/images/galerie/hack-2024.jpg",
+    "date": "Mars 2024"
+  },
+  {
+    "id": 2,
+    "titre": "Remise des diplômes — Promotion 2024",
+    "categorie": "Remises de diplômes",
+    "image": "media/images/galerie/diplomes-2024.jpg",
+    "date": "Juin 2024"
+  },
+  {
+    "id": 3,
+    "titre": "Conférence IA & Data Science",
+    "categorie": "Conférences",
+    "image": "media/images/galerie/conf-ia.jpg",
+    "date": "Octobre 2024"
+  },
+  {
+    "id": 4,
+    "titre": "Vainqueurs Hackathon Cybersécurité",
+    "categorie": "Hackathons",
+    "image": "media/images/galerie/hack-cyber.jpg",
+    "date": "Novembre 2024"
+  },
+  {
+    "id": 5,
+    "titre": "Journée Portes Ouvertes 2024",
+    "categorie": "Événements",
+    "image": "media/images/galerie/jpo-2024.jpg",
+    "date": "Janvier 2024"
+  },
+  {
+    "id": 6,
+    "titre": "Table ronde — Transformation numérique",
+    "categorie": "Conférences",
+    "image": "media/images/galerie/table-ronde.jpg",
+    "date": "Février 2024"
+  },
+  {
+    "id": 7,
+    "titre": "Soutenances projets — L3 Info",
+    "categorie": "Événements",
+    "image": "media/images/galerie/soutenances-l3.jpg",
+    "date": "Mai 2024"
+  },
+  {
+    "id": 8,
+    "titre": "Atelier Robotique & IoT",
+    "categorie": "Événements",
+    "image": "media/images/galerie/atelier-iot.jpg",
+    "date": "Avril 2024"
+  },
+  {
+    "id": 9,
+    "titre": "Promotion M2 — Cérémonie 2023",
+    "categorie": "Remises de diplômes",
+    "image": "media/images/galerie/diplomes-2023.jpg",
+    "date": "Juin 2023"
+  },
+  {
+    "id": 10,
+    "titre": "Hackathon IA — 48h non-stop",
+    "categorie": "Hackathons",
+    "image": "media/images/galerie/hack-ia.jpg",
+    "date": "Décembre 2023"
+  },
+  {
+    "id": 11,
+    "titre": "Conférence Cybersécurité & RGPD",
+    "categorie": "Conférences",
+    "image": "media/images/galerie/conf-cyber.jpg",
+    "date": "Septembre 2023"
+  },
+  {
+    "id": 12,
+    "titre": "Visite Capgemini — Immersion pro",
+    "categorie": "Événements",
+    "image": "media/images/galerie/visite-capgemini.jpg",
+    "date": "Mars 2023"
+  }
+]
